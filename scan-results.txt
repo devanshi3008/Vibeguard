@@ -1,0 +1,19 @@
+﻿SCAN RESULTS
+==================================================
+Status:    complete
+VibeScore: 0/100
+Findings:  6
+
+[HIGH] Hardcoded Secret/Credential
+  Line 2 | CWE-798 | A07:2021-Identification and Authentication Failures
+[HIGH] Insecure DOM Manipulation (XSS)
+  Line 11 | CWE-79 | A03:2021-Injection
+[CRITICAL] Dangerous eval() call
+  Line 15 | CWE-94 | A03:2021-Injection
+[MEDIUM] Missing await on Async Call
+  Line 15 | N/A | Best Practice
+[MEDIUM] Missing await on Async Call
+  Line 19 | N/A | Best Practice
+[CRITICAL] Potential Command Injection
+  Line 19 | CWE-78 | A03:2021-Injection
+

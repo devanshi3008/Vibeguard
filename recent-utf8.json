@@ -1,0 +1,24 @@
+﻿[
+  {
+    "id": "cmntca6dz0001106qr2j0dal7",
+    "userId": "cmnrb9fye0000gpdu577b78j9",
+    "status": "complete",
+    "vibeScore": 0,
+    "createdAt": "2026-04-10T20:09:13.175Z",
+    "updatedAt": "2026-04-10T20:09:13.405Z",
+    "_count": {
+      "findings": 0
+    }
+  },
+  {
+    "id": "cmntc8q2k0001ihykk9cu6lx2",
+    "userId": "cmnrb9fye0000gpdu577b78j9",
+    "status": "complete",
+    "vibeScore": 0,
+    "createdAt": "2026-04-10T20:08:05.369Z",
+    "updatedAt": "2026-04-10T20:08:05.583Z",
+    "_count": {
+      "findings": 0
+    }
+  }
+]
