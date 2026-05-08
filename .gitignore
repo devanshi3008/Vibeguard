@@ -1,0 +1,34 @@
+# Dependencies
+node_modules
+
+# Next.js
+.next
+out
+
+# Build output
+dist
+build
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Prisma
+.prisma
+
+# Logs
+*.log
+
+# Coverage
+coverage
+
+# Turbo
+.turbo
+
+# Vercel
+.vercel
+
+# OS files
+.DS_Store
+Thumbs.db
